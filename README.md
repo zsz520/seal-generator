@@ -2,7 +2,7 @@
 
 在线生成中英文电子印章，支持 15 种模板、高清 PNG/SVG 导出、自定义 Logo、防伪微文字。
 
-**🌐 在线使用**: [https://seal-generator.vercel.app](https://seal-generator.vercel.app) *(部署后生效)*
+**🌐 在线使用**: [https://zsz520.github.io/seal-generator/](https://zsz520.github.io/seal-generator/)
 
 ## ✨ 功能
 
@@ -30,6 +30,8 @@ npm run build
 # 预览生产版本
 npm run preview
 ```
+
+推送到 `master` 分支后，GitHub Actions 会自动构建并发布到 GitHub Pages。
 
 ## 🛠️ 技术栈
 
